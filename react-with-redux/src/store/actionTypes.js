@@ -1,0 +1,14 @@
+// Action Types
+export const APPLY_LEAVE_START = 'leaves/APPLY_LEAVE_START';
+export const APPLY_LEAVE_SUCCESS = 'leaves/APPLY_LEAVE_SUCCESS';
+export const APPLY_LEAVE_FAILURE = 'leaves/APPLY_LEAVE_FAILURE';
+
+export const APPROVE_LEAVE_START = 'leaves/APPROVE_LEAVE_START';
+export const APPROVE_LEAVE_SUCCESS = 'leaves/APPROVE_LEAVE_SUCCESS';
+export const APPROVE_LEAVE_FAILURE = 'leaves/APPROVE_LEAVE_FAILURE';
+
+export const REJECT_LEAVE_START = 'leaves/REJECT_LEAVE_START';
+export const REJECT_LEAVE_SUCCESS = 'leaves/REJECT_LEAVE_SUCCESS';
+export const REJECT_LEAVE_FAILURE = 'leaves/REJECT_LEAVE_FAILURE';
+
+export const CLEAR_ERROR = 'leaves/CLEAR_ERROR';
